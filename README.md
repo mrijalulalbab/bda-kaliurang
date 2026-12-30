@@ -14,7 +14,7 @@ Muh. Rijalul Albab Ulinnur (24523196) · Dwi Pramesti (24523046)
 | `laporan/` | Laporan akhir (PDF, dan Word untuk diedit) |
 | `dashboard/` | `Dashboard_Kaliurang.html` (buka di browser) dan `Dashboard_Kaliurang.ipynb` (Google Colab) |
 | `scripts/` | Tiga skrip PySpark, dijalankan berurutan |
-| `data_raw/` | Data mentah (4 dari 5 sumber, lihat Catatan data) |
+| `data_raw/` | Data mentah (5 sumber) |
 | `data_clean/` | Hasil analisis |
 
 ## Menjalankan ulang
@@ -29,4 +29,4 @@ Perlu Python 3.10+ dan Java 17+. Hasil ada di `data_clean/`.
 
 ## Catatan data
 
-`data_raw/ulasan_gmaps.csv` (data mentah ulasan Google Maps, berisi nama dan profil reviewer) tidak disertakan di repo ini. Hasil olahannya yang tidak memuat nama reviewer ada di `data_clean/ulasan_bersih.csv`, sehingga dashboard dan hasil analisis tetap bisa dibuka. Untuk menjalankan ulang `scripts/03_sentimen_aspek.py` dari awal, data ulasan perlu dikumpulkan ulang atau diminta dari penulis.
+`data_raw/ulasan_gmaps.csv` hanya memuat kolom yang dipakai analisis (ID ulasan, nama objek, bintang, teks, tanggal). Data pribadi reviewer (nama, foto, profil) tidak disertakan.
