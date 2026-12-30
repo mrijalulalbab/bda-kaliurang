@@ -1,0 +1,14 @@
+# Slide dan naskah presentasi tidak diunggah
+presentasi/
+
+# Arsip versi lama
+_arsip_versi_lengkap/
+
+# File sementara
+__pycache__/
+*.pyc
+.DS_Store
+spark-warehouse/
+metastore_db/
+derby.log
+.ipynb_checkpoints/

@@ -1,0 +1,221 @@
+tanggal,nama_libur,jenis
+2015-01-01,Tahun Baru Masehi,libur_nasional
+2015-01-03,Maulid Nabi Muhammad SAW 1436 H,libur_nasional
+2015-02-19,Tahun Baru Imlek 2566 Kongzili,libur_nasional
+2015-03-21,Hari Raya Nyepi,libur_nasional
+2015-04-03,Wafat Isa Almasih,libur_nasional
+2015-05-01,Hari Buruh Internasional,libur_nasional
+2015-05-14,Kenaikan Yesus Kristus,libur_nasional
+2015-05-16,Isra' Mi'raj Nabi Muhammad SAW,libur_nasional
+2015-06-01,Hari Lahirnya Pancasila,libur_nasional
+2015-06-02,Hari Raya Waisak 2559,libur_nasional
+2015-07-17,Hari Raya Idul Fitri 1436 H,libur_nasional
+2015-07-18,Hari Raya Idul Fitri 1436 H,libur_nasional
+2015-08-17,Hari Proklamasi Kemerdekaan RI,libur_nasional
+2015-09-24,Hari Raya Idul Adha 1436 H,libur_nasional
+2015-10-14,Tahun Baru Islam 1437 H,libur_nasional
+2015-12-24,Maulid Nabi Muhammad SAW 1437 H,libur_nasional
+2015-12-25,Hari Raya Natal,libur_nasional
+2016-01-01,Tahun Baru Masehi,libur_nasional
+2016-02-08,Tahun Baru Imlek 2567 Kongzili,libur_nasional
+2016-03-09,Hari Raya Nyepi,libur_nasional
+2016-03-25,Wafat Isa Al-Masih,libur_nasional
+2016-05-01,Hari Buruh Internasional,libur_nasional
+2016-05-05,Kenaikan Yesus Kristus,libur_nasional
+2016-05-06,Isra' Mi'raj Nabi Muhammad SAW,libur_nasional
+2016-05-22,Hari Raya Waisak 2560,libur_nasional
+2016-06-01,Hari Lahirnya Pancasila,libur_nasional
+2016-07-06,Hari Raya Idul Fitri 1437 H,libur_nasional
+2016-07-07,Hari Raya Idul Fitri 1437 H,libur_nasional
+2016-08-17,Hari Proklamasi Kemerdekaan RI,libur_nasional
+2016-09-12,Hari Raya Idul Adha 1437 H,libur_nasional
+2016-10-02,Tahun Baru Islam 1438 H,libur_nasional
+2016-12-12,Maulid Nabi Muhammad SAW,libur_nasional
+2016-12-25,Hari Raya Natal,libur_nasional
+2017-01-01,Tahun Baru Masehi,libur_nasional
+2017-01-28,Tahun Baru Imlek 2568 Kongzili,libur_nasional
+2017-03-28,Hari Raya Nyepi,libur_nasional
+2017-04-14,Wafat Isa Al Masih,libur_nasional
+2017-04-24,Isra Miraj Nabi Muhammad SAW,libur_nasional
+2017-05-01,Hari Buruh Internasional,libur_nasional
+2017-05-11,Hari Raya Waisak 2561,libur_nasional
+2017-05-25,Kenaikan Isa Al Masih,libur_nasional
+2017-06-01,Hari Lahirnya Pancasila,libur_nasional
+2017-06-25,Hari Raya Idul Fitri 1438 Hijriah,libur_nasional
+2017-06-26,Hari Raya Idul Fitri 1438 Hijriah,libur_nasional
+2017-08-17,Hari Proklamasi Kemerdekaan RI,libur_nasional
+2017-09-01,Hari Raya Idul Adha 1438 Hijriah,libur_nasional
+2017-09-21,Tahun Baru Islam 1439 Hijriah,libur_nasional
+2017-12-01,Maulid Nabi Muhammad SAW,libur_nasional
+2017-12-25,Hari Raya Natal,libur_nasional
+2018-01-01,Tahun Baru Masehi,libur_nasional
+2018-02-16,Tahun Baru Imlek 2569 Kongzili,libur_nasional
+2018-03-17,Hari Raya Nyepi,libur_nasional
+2018-03-18,Hari Raya Nyepi,libur_nasional
+2018-03-30,Wafat Isa Al Masih,libur_nasional
+2018-04-14,Isra Mikraj Nabi Muhammad SAW,libur_nasional
+2018-05-01,Hari Buruh Internasional,libur_nasional
+2018-05-10,Kenaikan Isa Al Masih,libur_nasional
+2018-05-29,Hari Raya Waisak 2562,libur_nasional
+2018-06-01,Hari Lahirnya Pancasila,libur_nasional
+2018-06-15,Hari Raya Idul Fitri 1439 Hijriyah,libur_nasional
+2018-06-16,Hari Raya Idul Fitri 1439 Hijriyah,libur_nasional
+2018-08-17,Hari Proklamasi Kemerdekaan RI,libur_nasional
+2018-08-22,Hari Raya Idul Adha 1439 Hijriyah,libur_nasional
+2018-09-11,Tahun Baru Islam 1440 Hijriyah,libur_nasional
+2018-11-20,Maulid Nabi Muhammad SAW,libur_nasional
+2018-12-25,Hari Raya Natal,libur_nasional
+2019-01-01,Tahun Baru Masehi,libur_nasional
+2019-02-05,Tahun Baru Imlek 2570 Kongzili,libur_nasional
+2019-03-07,Hari Raya Nyepi,libur_nasional
+2019-04-03,Isra Mikraj Nabi Muhammad SAW,libur_nasional
+2019-04-19,Wafat Isa Al Masih,libur_nasional
+2019-05-01,Hari Buruh Internasional,libur_nasional
+2019-05-19,Hari Raya Waisak 2563,libur_nasional
+2019-05-30,Kenaikan Isa Al Masih,libur_nasional
+2019-06-01,Hari Lahirnya Pancasila,libur_nasional
+2019-06-05,Hari Raya Idul Fitri 1440 Hijriyah,libur_nasional
+2019-06-06,Hari Raya Idul Fitri 1440 Hijriyah,libur_nasional
+2019-08-11,Hari Raya Idul Adha 1440 Hijriyah,libur_nasional
+2019-08-17,Hari Proklamasi Kemerdekaan RI,libur_nasional
+2019-09-01,Tahun Baru Islam 1441 Hijriyah,libur_nasional
+2019-11-09,Maulid Nabi Muhammad SAW,libur_nasional
+2019-12-25,Hari Raya Natal,libur_nasional
+2020-01-01,Tahun Baru Masehi,libur_nasional
+2020-01-25,Tahun Baru Imlek 2571 Kongzili,libur_nasional
+2020-03-22,Isra Mikraj Nabi Muhammad SAW,libur_nasional
+2020-03-25,Hari Raya Nyepi,libur_nasional
+2020-04-10,Wafat Isa Al Masih,libur_nasional
+2020-05-01,Hari Buruh Internasional,libur_nasional
+2020-05-07,Hari Raya Waisak 2564,libur_nasional
+2020-05-21,Kenaikan Isa Al Masih,libur_nasional
+2020-05-24,Hari Raya Idul Fitri 1441 Hijriyah,libur_nasional
+2020-05-25,Hari Raya Idul Fitri 1441 Hijriyah,libur_nasional
+2020-06-01,Hari Lahirnya Pancasila,libur_nasional
+2020-07-31,Hari Raya Idul Adha 1441 Hijriyah,libur_nasional
+2020-08-17,Hari Proklamasi Kemerdekaan RI,libur_nasional
+2020-08-20,Tahun Baru Islam 1442 Hijriyah,libur_nasional
+2020-10-29,Maulid Nabi Muhammad SAW,libur_nasional
+2020-12-25,Hari Raya Natal,libur_nasional
+2021-01-01,Tahun Baru Masehi,libur_nasional
+2021-02-12,Tahun Baru Imlek 2572 Kongzili,libur_nasional
+2021-03-11,Isra Mikraj Nabi Muhammad SAW,libur_nasional
+2021-03-14,Hari Raya Nyepi,libur_nasional
+2021-04-02,Wafat Isa Al Masih,libur_nasional
+2021-05-01,Hari Buruh Internasional,libur_nasional
+2021-05-13,Hari Raya Idul Fitri 1442 Hijriyah,libur_nasional
+2021-05-13,Kenaikan Isa Al Masih,libur_nasional
+2021-05-14,Hari Raya Idul Fitri 1442 Hijriyah,libur_nasional
+2021-05-26,Hari Raya Waisak 2565,libur_nasional
+2021-06-01,Hari Lahirnya Pancasila,libur_nasional
+2021-07-20,Hari Raya Idul Adha 1442 Hijriyah,libur_nasional
+2021-08-10,Tahun Baru Islam 1443 Hijriyah,libur_nasional
+2021-08-17,Hari Proklamasi Kemerdekaan RI,libur_nasional
+2021-10-19,Maulid Nabi Muhammad SAW,libur_nasional
+2021-12-25,Hari Raya Natal,libur_nasional
+2022-01-01,Tahun Baru Masehi,libur_nasional
+2022-02-01,Tahun Baru Imlek 2573 Kongzili,libur_nasional
+2022-02-28,Isra Mikraj Nabi Muhammad SAW,libur_nasional
+2022-03-03,Hari Raya Nyepi,libur_nasional
+2022-04-15,Wafat Isa Al Masih,libur_nasional
+2022-05-01,Hari Buruh Internasional,libur_nasional
+2022-05-02,Hari Raya Idul Fitri 1443 Hijriyah,libur_nasional
+2022-05-03,Hari Raya Idul Fitri 1443 Hijriyah,libur_nasional
+2022-05-16,Hari Raya Waisak 2566,libur_nasional
+2022-05-26,Kenaikan Isa Al Masih,libur_nasional
+2022-06-01,Hari Lahirnya Pancasila,libur_nasional
+2022-07-09,Hari Raya Idul Adha 1443 Hijriyah,libur_nasional
+2022-07-30,Tahun Baru Islam 1444 Hijriyah,libur_nasional
+2022-08-17,Hari Proklamasi Kemerdekaan RI,libur_nasional
+2022-10-08,Maulid Nabi Muhammad SAW,libur_nasional
+2022-12-25,Hari Raya Natal,libur_nasional
+2023-01-01,Tahun Baru Masehi,libur_nasional
+2023-01-22,Tahun Baru Imlek 2574 Kongzili,libur_nasional
+2023-02-18,Isra Mikraj Nabi Muhammad SAW,libur_nasional
+2023-03-22,Hari Raya Nyepi,libur_nasional
+2023-04-07,Wafat Isa Al Masih,libur_nasional
+2023-04-22,Hari Raya Idul Fitri 1444 Hijriyah,libur_nasional
+2023-04-23,Hari Raya Idul Fitri 1444 Hijriyah,libur_nasional
+2023-05-01,Hari Buruh Internasional,libur_nasional
+2023-05-18,Kenaikan Isa Al Masih,libur_nasional
+2023-06-01,Hari Lahirnya Pancasila,libur_nasional
+2023-06-04,Hari Raya Waisak 2567,libur_nasional
+2023-06-29,Hari Raya Idul Adha 1444 Hijriyah,libur_nasional
+2023-07-19,Tahun Baru Islam 1445 Hijriyah,libur_nasional
+2023-08-17,Hari Proklamasi Kemerdekaan RI,libur_nasional
+2023-09-28,Maulid Nabi Muhammad SAW,libur_nasional
+2023-12-25,Hari Raya Natal,libur_nasional
+2024-01-01,Tahun Baru Masehi,libur_nasional
+2024-02-08,Isra Mikraj Nabi Muhammad SAW,libur_nasional
+2024-02-10,Tahun Baru Imlek 2575 Kongzili,libur_nasional
+2024-03-11,Hari Raya Nyepi,libur_nasional
+2024-03-29,Wafat Isa Al Masih,libur_nasional
+2024-04-10,Hari Raya Idul Fitri 1445 Hijriyah,libur_nasional
+2024-04-11,Hari Raya Idul Fitri 1445 Hijriyah,libur_nasional
+2024-05-01,Hari Buruh Internasional,libur_nasional
+2024-05-09,Kenaikan Isa Al Masih,libur_nasional
+2024-05-23,Hari Raya Waisak 2568,libur_nasional
+2024-06-01,Hari Lahirnya Pancasila,libur_nasional
+2024-06-17,Hari Raya Idul Adha 1445 Hijriyah,libur_nasional
+2024-07-07,Tahun Baru Islam 1446 Hijriyah,libur_nasional
+2024-08-17,Hari Proklamasi Kemerdekaan RI,libur_nasional
+2024-09-15,Maulid Nabi Muhammad SAW,libur_nasional
+2024-12-25,Hari Raya Natal,libur_nasional
+2025-01-01,Tahun Baru Masehi,libur_nasional
+2025-01-27,Isra Mikraj Nabi Muhammad SAW,libur_nasional
+2025-01-29,Tahun Baru Imlek 2576 Kongzili,libur_nasional
+2025-03-29,Hari Raya Nyepi,libur_nasional
+2025-03-31,Hari Raya Idul Fitri 1446 Hijriyah,libur_nasional
+2025-04-01,Hari Raya Idul Fitri 1446 Hijriyah,libur_nasional
+2025-04-18,Wafat Isa Al Masih,libur_nasional
+2025-05-01,Hari Buruh Internasional,libur_nasional
+2025-05-12,Hari Raya Waisak 2569,libur_nasional
+2025-05-29,Kenaikan Isa Al Masih,libur_nasional
+2025-06-01,Hari Lahirnya Pancasila,libur_nasional
+2025-06-07,Hari Raya Idul Adha 1446 Hijriyah,libur_nasional
+2025-06-27,Tahun Baru Islam 1447 Hijriyah,libur_nasional
+2025-08-17,Hari Proklamasi Kemerdekaan RI,libur_nasional
+2025-09-05,Maulid Nabi Muhammad SAW,libur_nasional
+2025-12-25,Hari Raya Natal,libur_nasional
+2026-01-01,Tahun Baru Masehi,libur_nasional
+2026-01-16,Isra Mikraj Nabi Muhammad SAW,libur_nasional
+2026-02-17,Tahun Baru Imlek 2577 Kongzili,libur_nasional
+2026-03-19,Hari Raya Nyepi,libur_nasional
+2026-03-20,Hari Raya Idul Fitri 1447 Hijriyah,libur_nasional
+2026-03-21,Hari Raya Idul Fitri 1447 Hijriyah,libur_nasional
+2026-04-03,Wafat Isa Al Masih,libur_nasional
+2026-05-01,Hari Buruh Internasional,libur_nasional
+2026-05-14,Kenaikan Isa Al Masih,libur_nasional
+2026-05-27,Hari Raya Idul Adha 1447 Hijriyah,libur_nasional
+2026-05-31,Hari Raya Waisak 2570,libur_nasional
+2026-06-01,Hari Lahirnya Pancasila,libur_nasional
+2026-06-16,Tahun Baru Islam 1448 Hijriyah,libur_nasional
+2026-08-17,Hari Proklamasi Kemerdekaan RI,libur_nasional
+2026-08-25,Maulid Nabi Muhammad SAW,libur_nasional
+2026-12-25,Hari Raya Natal,libur_nasional
+2027-01-01,Tahun Baru 2027 Masehi,libur_nasional
+2027-01-05,Isra Mikraj Nabi Muhammad SAW 1448 H,libur_nasional
+2027-02-05,Cuti bersama Imlek,cuti_bersama
+2027-02-06,Tahun Baru Imlek 2578 Kongzili,libur_nasional
+2027-03-08,Hari Suci Nyepi,libur_nasional
+2027-03-09,Cuti bersama Idul Fitri,cuti_bersama
+2027-03-10,Idul Fitri 1448 H,libur_nasional
+2027-03-11,Idul Fitri 1448 H,libur_nasional
+2027-03-12,Cuti bersama Idul Fitri,cuti_bersama
+2027-03-15,Cuti bersama Idul Fitri,cuti_bersama
+2027-03-25,Cuti bersama Wafat Yesus Kristus,cuti_bersama
+2027-03-26,Wafat Yesus Kristus,libur_nasional
+2027-03-28,Paskah,libur_nasional
+2027-05-01,Hari Buruh Internasional,libur_nasional
+2027-05-06,Kenaikan Yesus Kristus,libur_nasional
+2027-05-17,Idul Adha 1448 H,libur_nasional
+2027-05-18,Cuti bersama Idul Adha,cuti_bersama
+2027-05-19,Cuti bersama Waisak,cuti_bersama
+2027-05-20,Hari Raya Waisak 2571,libur_nasional
+2027-06-01,Hari Lahir Pancasila,libur_nasional
+2027-06-06,Tahun Baru Islam 1449 H,libur_nasional
+2027-08-15,Maulid Nabi Muhammad SAW,libur_nasional
+2027-08-17,Proklamasi Kemerdekaan RI,libur_nasional
+2027-12-24,Cuti bersama Natal,cuti_bersama
+2027-12-25,Hari Raya Natal,libur_nasional
+2027-12-26,Isra Mikraj Nabi Muhammad SAW 1449 H,libur_nasional

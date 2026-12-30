@@ -1,0 +1,13 @@
+bulan,tahun,forecast_kawasan,n_hari_long_weekend_non_lebaran,n_hari_pasca_lebaran,n_hari_ramadan,libur_sekolah_reguler,indeks_vs_rata2,status
+1,2027,172938.0,5,0,0,3,1.02,ramai
+2,2027,52693.0,3,0,21,0,0.31,sepi
+3,2027,325281.0,8,8,9,0,1.92,PUNCAK - tambah kapasitas
+4,2027,104874.0,0,0,0,0,0.62,sepi
+5,2027,324484.0,16,0,0,0,1.91,PUNCAK - tambah kapasitas
+6,2027,158668.0,1,0,0,7,0.94,normal
+7,2027,208448.0,0,0,0,14,1.23,PUNCAK - tambah kapasitas
+8,2027,139092.0,4,0,0,0,0.82,normal
+9,2027,104874.0,0,0,0,0,0.62,sepi
+10,2027,104874.0,0,0,0,0,0.62,sepi
+11,2027,104874.0,0,0,0,0,0.62,sepi
+12,2027,233535.0,3,0,0,12,1.38,PUNCAK - tambah kapasitas

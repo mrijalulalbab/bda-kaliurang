@@ -1,0 +1,157 @@
+tahun,bulan,objek,kelompok,forecast,n_hari_long_weekend_non_lebaran,n_hari_pasca_lebaran,n_hari_ramadan,libur_sekolah_reguler
+2027,1,Agrowisata Bhumi Merapi,alam,1142.0,5,0,0,3
+2027,2,Agrowisata Bhumi Merapi,alam,347.0,3,0,21,0
+2027,3,Agrowisata Bhumi Merapi,alam,2149.0,8,8,9,0
+2027,4,Agrowisata Bhumi Merapi,alam,692.0,0,0,0,0
+2027,5,Agrowisata Bhumi Merapi,alam,2143.0,16,0,0,0
+2027,6,Agrowisata Bhumi Merapi,alam,1048.0,1,0,0,7
+2027,7,Agrowisata Bhumi Merapi,alam,1377.0,0,0,0,14
+2027,8,Agrowisata Bhumi Merapi,alam,918.0,4,0,0,0
+2027,9,Agrowisata Bhumi Merapi,alam,692.0,0,0,0,0
+2027,10,Agrowisata Bhumi Merapi,alam,692.0,0,0,0,0
+2027,11,Agrowisata Bhumi Merapi,alam,692.0,0,0,0,0
+2027,12,Agrowisata Bhumi Merapi,alam,1542.0,3,0,0,12
+2027,1,Gardu Pandang Kaliurang,alam,2929.0,5,0,0,3
+2027,2,Gardu Pandang Kaliurang,alam,892.0,3,0,21,0
+2027,3,Gardu Pandang Kaliurang,alam,5511.0,8,8,9,0
+2027,4,Gardu Pandang Kaliurang,alam,1776.0,0,0,0,0
+2027,5,Gardu Pandang Kaliurang,alam,5497.0,16,0,0,0
+2027,6,Gardu Pandang Kaliurang,alam,2688.0,1,0,0,7
+2027,7,Gardu Pandang Kaliurang,alam,3531.0,0,0,0,14
+2027,8,Gardu Pandang Kaliurang,alam,2356.0,4,0,0,0
+2027,9,Gardu Pandang Kaliurang,alam,1776.0,0,0,0,0
+2027,10,Gardu Pandang Kaliurang,alam,1776.0,0,0,0,0
+2027,11,Gardu Pandang Kaliurang,alam,1776.0,0,0,0,0
+2027,12,Gardu Pandang Kaliurang,alam,3956.0,3,0,0,12
+2027,1,Heha Forest,buatan,5977.0,5,0,0,3
+2027,2,Heha Forest,buatan,1821.0,3,0,21,0
+2027,3,Heha Forest,buatan,11243.0,8,8,9,0
+2027,4,Heha Forest,buatan,3625.0,0,0,0,0
+2027,5,Heha Forest,buatan,11216.0,16,0,0,0
+2027,6,Heha Forest,buatan,5484.0,1,0,0,7
+2027,7,Heha Forest,buatan,7205.0,0,0,0,14
+2027,8,Heha Forest,buatan,4807.0,4,0,0,0
+2027,9,Heha Forest,buatan,3625.0,0,0,0,0
+2027,10,Heha Forest,buatan,3625.0,0,0,0,0
+2027,11,Heha Forest,buatan,3625.0,0,0,0,0
+2027,12,Heha Forest,buatan,8072.0,3,0,0,12
+2027,1,Kaliadem (bunker),alam,32516.0,5,0,0,3
+2027,2,Kaliadem (bunker),alam,9908.0,3,0,21,0
+2027,3,Kaliadem (bunker),alam,61158.0,8,8,9,0
+2027,4,Kaliadem (bunker),alam,19719.0,0,0,0,0
+2027,5,Kaliadem (bunker),alam,61009.0,16,0,0,0
+2027,6,Kaliadem (bunker),alam,29833.0,1,0,0,7
+2027,7,Kaliadem (bunker),alam,39192.0,0,0,0,14
+2027,8,Kaliadem (bunker),alam,26153.0,4,0,0,0
+2027,9,Kaliadem (bunker),alam,19719.0,0,0,0,0
+2027,10,Kaliadem (bunker),alam,19719.0,0,0,0,0
+2027,11,Kaliadem (bunker),alam,19719.0,0,0,0,0
+2027,12,Kaliadem (bunker),alam,43909.0,3,0,0,12
+2027,1,Ledok Sambi,alam,25279.0,5,0,0,3
+2027,2,Ledok Sambi,alam,7703.0,3,0,21,0
+2027,3,Ledok Sambi,alam,47547.0,8,8,9,0
+2027,4,Ledok Sambi,alam,15330.0,0,0,0,0
+2027,5,Ledok Sambi,alam,47430.0,16,0,0,0
+2027,6,Ledok Sambi,alam,23193.0,1,0,0,7
+2027,7,Ledok Sambi,alam,30470.0,0,0,0,14
+2027,8,Ledok Sambi,alam,20332.0,4,0,0,0
+2027,9,Ledok Sambi,alam,15330.0,0,0,0,0
+2027,10,Ledok Sambi,alam,15330.0,0,0,0,0
+2027,11,Ledok Sambi,alam,15330.0,0,0,0,0
+2027,12,Ledok Sambi,alam,34137.0,3,0,0,12
+2027,1,Museum Gempa Prof Sarwidi,museum,93.0,5,0,0,3
+2027,2,Museum Gempa Prof Sarwidi,museum,28.0,3,0,21,0
+2027,3,Museum Gempa Prof Sarwidi,museum,176.0,8,8,9,0
+2027,4,Museum Gempa Prof Sarwidi,museum,56.0,0,0,0,0
+2027,5,Museum Gempa Prof Sarwidi,museum,175.0,16,0,0,0
+2027,6,Museum Gempa Prof Sarwidi,museum,85.0,1,0,0,7
+2027,7,Museum Gempa Prof Sarwidi,museum,112.0,0,0,0,14
+2027,8,Museum Gempa Prof Sarwidi,museum,75.0,4,0,0,0
+2027,9,Museum Gempa Prof Sarwidi,museum,56.0,0,0,0,0
+2027,10,Museum Gempa Prof Sarwidi,museum,56.0,0,0,0,0
+2027,11,Museum Gempa Prof Sarwidi,museum,56.0,0,0,0,0
+2027,12,Museum Gempa Prof Sarwidi,museum,126.0,3,0,0,12
+2027,1,Museum Gunungapi Merapi,museum,5700.0,5,0,0,3
+2027,2,Museum Gunungapi Merapi,museum,1736.0,3,0,21,0
+2027,3,Museum Gunungapi Merapi,museum,10721.0,8,8,9,0
+2027,4,Museum Gunungapi Merapi,museum,3456.0,0,0,0,0
+2027,5,Museum Gunungapi Merapi,museum,10695.0,16,0,0,0
+2027,6,Museum Gunungapi Merapi,museum,5229.0,1,0,0,7
+2027,7,Museum Gunungapi Merapi,museum,6870.0,0,0,0,14
+2027,8,Museum Gunungapi Merapi,museum,4584.0,4,0,0,0
+2027,9,Museum Gunungapi Merapi,museum,3456.0,0,0,0,0
+2027,10,Museum Gunungapi Merapi,museum,3456.0,0,0,0,0
+2027,11,Museum Gunungapi Merapi,museum,3456.0,0,0,0,0
+2027,12,Museum Gunungapi Merapi,museum,7697.0,3,0,0,12
+2027,1,Museum Ullen Sentalu,museum,8031.0,5,0,0,3
+2027,2,Museum Ullen Sentalu,museum,2447.0,3,0,21,0
+2027,3,Museum Ullen Sentalu,museum,15106.0,8,8,9,0
+2027,4,Museum Ullen Sentalu,museum,4870.0,0,0,0,0
+2027,5,Museum Ullen Sentalu,museum,15069.0,16,0,0,0
+2027,6,Museum Ullen Sentalu,museum,7368.0,1,0,0,7
+2027,7,Museum Ullen Sentalu,museum,9680.0,0,0,0,14
+2027,8,Museum Ullen Sentalu,museum,6459.0,4,0,0,0
+2027,9,Museum Ullen Sentalu,museum,4870.0,0,0,0,0
+2027,10,Museum Ullen Sentalu,museum,4870.0,0,0,0,0
+2027,11,Museum Ullen Sentalu,museum,4870.0,0,0,0,0
+2027,12,Museum Ullen Sentalu,museum,10845.0,3,0,0,12
+2027,1,Suraloka Zoo,buatan,14851.0,5,0,0,3
+2027,2,Suraloka Zoo,buatan,4525.0,3,0,21,0
+2027,3,Suraloka Zoo,buatan,27933.0,8,8,9,0
+2027,4,Suraloka Zoo,buatan,9006.0,0,0,0,0
+2027,5,Suraloka Zoo,buatan,27864.0,16,0,0,0
+2027,6,Suraloka Zoo,buatan,13625.0,1,0,0,7
+2027,7,Suraloka Zoo,buatan,17900.0,0,0,0,14
+2027,8,Suraloka Zoo,buatan,11944.0,4,0,0,0
+2027,9,Suraloka Zoo,buatan,9006.0,0,0,0,0
+2027,10,Suraloka Zoo,buatan,9006.0,0,0,0,0
+2027,11,Suraloka Zoo,buatan,9006.0,0,0,0,0
+2027,12,Suraloka Zoo,buatan,20054.0,3,0,0,12
+2027,1,TNGM Kalikuning-Tlogo Muncar-Pluyon,alam,14756.0,5,0,0,3
+2027,2,TNGM Kalikuning-Tlogo Muncar-Pluyon,alam,4496.0,3,0,21,0
+2027,3,TNGM Kalikuning-Tlogo Muncar-Pluyon,alam,27754.0,8,8,9,0
+2027,4,TNGM Kalikuning-Tlogo Muncar-Pluyon,alam,8948.0,0,0,0,0
+2027,5,TNGM Kalikuning-Tlogo Muncar-Pluyon,alam,27687.0,16,0,0,0
+2027,6,TNGM Kalikuning-Tlogo Muncar-Pluyon,alam,13539.0,1,0,0,7
+2027,7,TNGM Kalikuning-Tlogo Muncar-Pluyon,alam,17786.0,0,0,0,14
+2027,8,TNGM Kalikuning-Tlogo Muncar-Pluyon,alam,11868.0,4,0,0,0
+2027,9,TNGM Kalikuning-Tlogo Muncar-Pluyon,alam,8948.0,0,0,0,0
+2027,10,TNGM Kalikuning-Tlogo Muncar-Pluyon,alam,8948.0,0,0,0,0
+2027,11,TNGM Kalikuning-Tlogo Muncar-Pluyon,alam,8948.0,0,0,0,0
+2027,12,TNGM Kalikuning-Tlogo Muncar-Pluyon,alam,19926.0,3,0,0,12
+2027,1,Taman Rekreasi Anak Kaliurang (Kaliurang Park),buatan,3605.0,5,0,0,3
+2027,2,Taman Rekreasi Anak Kaliurang (Kaliurang Park),buatan,1098.0,3,0,21,0
+2027,3,Taman Rekreasi Anak Kaliurang (Kaliurang Park),buatan,6781.0,8,8,9,0
+2027,4,Taman Rekreasi Anak Kaliurang (Kaliurang Park),buatan,2186.0,0,0,0,0
+2027,5,Taman Rekreasi Anak Kaliurang (Kaliurang Park),buatan,6764.0,16,0,0,0
+2027,6,Taman Rekreasi Anak Kaliurang (Kaliurang Park),buatan,3307.0,1,0,0,7
+2027,7,Taman Rekreasi Anak Kaliurang (Kaliurang Park),buatan,4345.0,0,0,0,14
+2027,8,Taman Rekreasi Anak Kaliurang (Kaliurang Park),buatan,2899.0,4,0,0,0
+2027,9,Taman Rekreasi Anak Kaliurang (Kaliurang Park),buatan,2186.0,0,0,0,0
+2027,10,Taman Rekreasi Anak Kaliurang (Kaliurang Park),buatan,2186.0,0,0,0,0
+2027,11,Taman Rekreasi Anak Kaliurang (Kaliurang Park),buatan,2186.0,0,0,0,0
+2027,12,Taman Rekreasi Anak Kaliurang (Kaliurang Park),buatan,4868.0,3,0,0,12
+2027,1,Tlogo Putri,alam,55018.0,5,0,0,3
+2027,2,Tlogo Putri,alam,16766.0,3,0,21,0
+2027,3,Tlogo Putri,alam,103482.0,8,8,9,0
+2027,4,Tlogo Putri,alam,33366.0,0,0,0,0
+2027,5,Tlogo Putri,alam,103229.0,16,0,0,0
+2027,6,Tlogo Putri,alam,50479.0,1,0,0,7
+2027,7,Tlogo Putri,alam,66315.0,0,0,0,14
+2027,8,Tlogo Putri,alam,44251.0,4,0,0,0
+2027,9,Tlogo Putri,alam,33366.0,0,0,0,0
+2027,10,Tlogo Putri,alam,33366.0,0,0,0,0
+2027,11,Tlogo Putri,alam,33366.0,0,0,0,0
+2027,12,Tlogo Putri,alam,74296.0,3,0,0,12
+2027,1,Turgo-Merapi,alam,3041.0,5,0,0,3
+2027,2,Turgo-Merapi,alam,926.0,3,0,21,0
+2027,3,Turgo-Merapi,alam,5720.0,8,8,9,0
+2027,4,Turgo-Merapi,alam,1844.0,0,0,0,0
+2027,5,Turgo-Merapi,alam,5706.0,16,0,0,0
+2027,6,Turgo-Merapi,alam,2790.0,1,0,0,7
+2027,7,Turgo-Merapi,alam,3665.0,0,0,0,14
+2027,8,Turgo-Merapi,alam,2446.0,4,0,0,0
+2027,9,Turgo-Merapi,alam,1844.0,0,0,0,0
+2027,10,Turgo-Merapi,alam,1844.0,0,0,0,0
+2027,11,Turgo-Merapi,alam,1844.0,0,0,0,0
+2027,12,Turgo-Merapi,alam,4107.0,3,0,0,12

@@ -1,0 +1,11 @@
+aspek,n_kritis,pct_kritis,n_positif,pct_positif,lift,rating_rata2_penyebut,n_total_kritis,n_total_positif
+Aturan & jam buka,25,30.1,171,13.8,2.19,4.51,83,1243
+Harga & tiket,20,24.1,118,9.5,2.54,4.44,83,1243
+Pelayanan & staf,19,22.9,250,20.1,1.14,4.75,83,1243
+Atraksi tidak sesuai harapan,14,16.9,6,0.5,34.94,2.65,83,1243
+Fasilitas & perawatan,14,16.9,62,5.0,3.38,4.36,83,1243
+Parkir,6,7.2,55,4.4,1.63,4.51,83,1243
+Kebersihan & toilet,6,7.2,34,2.7,2.64,4.42,83,1243
+"Keramaian, antre & macet",5,6.0,49,3.9,1.53,4.52,83,1243
+Cuaca & kabut,3,3.6,56,4.5,0.8,4.73,83,1243
+Akses & jalan,0,0.0,7,0.6,0.0,4.86,83,1243

@@ -1,0 +1,5 @@
+fitur,koefisien_log,efek_per_hari_%
+n_hari_long_weekend_non_lebaran,0.07058720745641127,7.31
+n_hari_pasca_lebaran,0.11910301700881624,12.65
+n_hari_ramadan,-0.04285333561699708,-4.19
+libur_sekolah_reguler,0.04906225836558358,5.03

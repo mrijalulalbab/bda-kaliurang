@@ -1,0 +1,14 @@
+aktual,prediksi,n,model
+negatif,negatif,20,3_kelas
+negatif,netral,3,3_kelas
+negatif,positif,21,3_kelas
+netral,negatif,4,3_kelas
+netral,netral,5,3_kelas
+netral,positif,30,3_kelas
+positif,negatif,30,3_kelas
+positif,netral,39,3_kelas
+positif,positif,1174,3_kelas
+kritis,kritis,39,2_kelas
+kritis,positif,44,2_kelas
+positif,kritis,74,2_kelas
+positif,positif,1169,2_kelas

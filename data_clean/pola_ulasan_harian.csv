@@ -1,0 +1,13 @@
+faktor,nilai,n_hari,rata2_ulasan,median_ulasan
+hari_hujan,0,45,11.16,10.0
+hari_hujan,1,126,8.5,7.0
+hujan_lebat,0,159,9.43,7.0
+hujan_lebat,1,12,6.08,6.0
+is_libur_sekolah_approx,0,152,7.51,7.0
+is_libur_sekolah_approx,1,19,22.68,23.0
+is_long_weekend,0,164,9.07,7.0
+is_long_weekend,1,7,12.29,11.0
+is_weekend,0,121,7.84,7.0
+is_weekend,1,50,12.48,10.0
+libur_nasional,0,169,9.2,7.0
+libur_nasional,1,2,9.5,7.0

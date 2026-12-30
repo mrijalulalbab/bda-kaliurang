@@ -1,0 +1,79 @@
+tanggal,hari,nama_libur,panjang_libur,prioritas
+2027-01-01,Jumat,Tahun Baru 2027 Masehi,5,2 - long weekend
+2027-01-02,Sabtu,,5,2 - long weekend
+2027-01-03,Minggu,,5,2 - long weekend
+2027-01-04,Senin,,5,2 - long weekend
+2027-01-05,Selasa,Isra Mikraj Nabi Muhammad SAW 1448 H,5,2 - long weekend
+2027-02-05,Jumat,Cuti bersama Imlek,3,2 - long weekend
+2027-02-06,Sabtu,Tahun Baru Imlek 2578 Kongzili,3,2 - long weekend
+2027-02-07,Minggu,,3,2 - long weekend
+2027-03-06,Sabtu,,10,2 - long weekend
+2027-03-07,Minggu,,10,2 - long weekend
+2027-03-08,Senin,Hari Suci Nyepi,10,2 - long weekend
+2027-03-09,Selasa,Cuti bersama Idul Fitri,10,2 - long weekend
+2027-03-10,Rabu,Idul Fitri 1448 H,10,1 - pasca Lebaran
+2027-03-11,Kamis,Idul Fitri 1448 H,10,1 - pasca Lebaran
+2027-03-12,Jumat,Cuti bersama Idul Fitri,10,1 - pasca Lebaran
+2027-03-13,Sabtu,,10,1 - pasca Lebaran
+2027-03-14,Minggu,,10,1 - pasca Lebaran
+2027-03-15,Senin,Cuti bersama Idul Fitri,10,1 - pasca Lebaran
+2027-03-16,Selasa,,0,1 - pasca Lebaran
+2027-03-17,Rabu,,0,1 - pasca Lebaran
+2027-03-25,Kamis,Cuti bersama Wafat Yesus Kristus,4,2 - long weekend
+2027-03-26,Jumat,Wafat Yesus Kristus,4,2 - long weekend
+2027-03-27,Sabtu,,4,2 - long weekend
+2027-03-28,Minggu,Paskah,4,2 - long weekend
+2027-05-06,Kamis,Kenaikan Yesus Kristus,4,2 - long weekend
+2027-05-07,Jumat,,4,2 - long weekend
+2027-05-08,Sabtu,,4,2 - long weekend
+2027-05-09,Minggu,,4,2 - long weekend
+2027-05-15,Sabtu,,9,2 - long weekend
+2027-05-16,Minggu,,9,2 - long weekend
+2027-05-17,Senin,Idul Adha 1448 H,9,2 - long weekend
+2027-05-18,Selasa,Cuti bersama Idul Adha,9,2 - long weekend
+2027-05-19,Rabu,Cuti bersama Waisak,9,2 - long weekend
+2027-05-20,Kamis,Hari Raya Waisak 2571,9,2 - long weekend
+2027-05-21,Jumat,,9,2 - long weekend
+2027-05-22,Sabtu,,9,2 - long weekend
+2027-05-23,Minggu,,9,2 - long weekend
+2027-05-29,Sabtu,,4,2 - long weekend
+2027-05-30,Minggu,,4,2 - long weekend
+2027-05-31,Senin,,4,2 - long weekend
+2027-06-01,Selasa,Hari Lahir Pancasila,4,2 - long weekend
+2027-06-24,Kamis,,0,4 - hari kerja libur sekolah
+2027-06-25,Jumat,,0,4 - hari kerja libur sekolah
+2027-06-26,Sabtu,,2,3 - akhir pekan libur sekolah
+2027-06-27,Minggu,,2,3 - akhir pekan libur sekolah
+2027-06-28,Senin,,0,4 - hari kerja libur sekolah
+2027-06-29,Selasa,,0,4 - hari kerja libur sekolah
+2027-06-30,Rabu,,0,4 - hari kerja libur sekolah
+2027-07-01,Kamis,,0,4 - hari kerja libur sekolah
+2027-07-02,Jumat,,0,4 - hari kerja libur sekolah
+2027-07-03,Sabtu,,2,3 - akhir pekan libur sekolah
+2027-07-04,Minggu,,2,3 - akhir pekan libur sekolah
+2027-07-05,Senin,,0,4 - hari kerja libur sekolah
+2027-07-06,Selasa,,0,4 - hari kerja libur sekolah
+2027-07-07,Rabu,,0,4 - hari kerja libur sekolah
+2027-07-08,Kamis,,0,4 - hari kerja libur sekolah
+2027-07-09,Jumat,,0,4 - hari kerja libur sekolah
+2027-07-10,Sabtu,,2,3 - akhir pekan libur sekolah
+2027-07-11,Minggu,,2,3 - akhir pekan libur sekolah
+2027-07-12,Senin,,0,4 - hari kerja libur sekolah
+2027-07-13,Selasa,,0,4 - hari kerja libur sekolah
+2027-07-14,Rabu,,0,4 - hari kerja libur sekolah
+2027-08-14,Sabtu,,4,2 - long weekend
+2027-08-15,Minggu,Maulid Nabi Muhammad SAW,4,2 - long weekend
+2027-08-16,Senin,,4,2 - long weekend
+2027-08-17,Selasa,Proklamasi Kemerdekaan RI,4,2 - long weekend
+2027-12-20,Senin,,0,4 - hari kerja libur sekolah
+2027-12-21,Selasa,,0,4 - hari kerja libur sekolah
+2027-12-22,Rabu,,0,4 - hari kerja libur sekolah
+2027-12-23,Kamis,,0,4 - hari kerja libur sekolah
+2027-12-24,Jumat,Cuti bersama Natal,3,2 - long weekend
+2027-12-25,Sabtu,Hari Raya Natal,3,2 - long weekend
+2027-12-26,Minggu,Isra Mikraj Nabi Muhammad SAW 1449 H,3,2 - long weekend
+2027-12-27,Senin,,0,4 - hari kerja libur sekolah
+2027-12-28,Selasa,,0,4 - hari kerja libur sekolah
+2027-12-29,Rabu,,0,4 - hari kerja libur sekolah
+2027-12-30,Kamis,,0,4 - hari kerja libur sekolah
+2027-12-31,Jumat,,0,4 - hari kerja libur sekolah
