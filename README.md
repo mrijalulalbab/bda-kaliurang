@@ -14,9 +14,8 @@ Muh. Rijalul Albab Ulinnur (24523196) · Dwi Pramesti (24523046)
 | `laporan/` | Laporan akhir (PDF, dan Word untuk diedit) |
 | `dashboard/` | `Dashboard_Kaliurang.html` (buka di browser) dan `Dashboard_Kaliurang.ipynb` (Google Colab) |
 | `scripts/` | Tiga skrip PySpark, dijalankan berurutan |
-| `data_raw/` | Data mentah (5 sumber) |
+| `data_raw/` | Data mentah (4 dari 5 sumber, lihat Catatan data) |
 | `data_clean/` | Hasil analisis |
-| `_arsip_versi_lengkap/` | Versi lengkap sebelum diringkas (tidak untuk dikumpulkan) |
 
 ## Menjalankan ulang
 ```
